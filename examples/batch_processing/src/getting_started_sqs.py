@@ -20,7 +20,6 @@ def record_handler(record: SQSRecord):
     if payload:
         item: dict = json.loads(payload)
         logger.info(item)
-    ...
 
 
 @logger.inject_lambda_context
